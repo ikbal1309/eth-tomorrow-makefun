@@ -12,7 +12,7 @@ Competition entry for [ETH Tomorrow: Sharpest Price Call Wins](https://make.fun/
 
 - **Direction:** Long ETH toward $1,500
 - **Catalyst:** Today's 9 Dec 2026 US Federal Reserve interest-rate decision clearing event risk and ending the quantum-scare flush off the $1,243 weekend low
-- **Invalidation:** Exact single ETH/USD spot price below $1,400 support (`$1,392`)
+- **Invalidation:** ETH/USD UTC daily close below `$1,395` (just under `$1,400` support)
 
 ## Run
 

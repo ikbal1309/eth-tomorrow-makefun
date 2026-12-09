@@ -8,10 +8,10 @@ OUTPUT_PATH = Path("/output/entry.txt")
 MAX_CHARS = 240
 
 ENTRY_TEXT = (
-    "Long ETH on 10 Dec 2026 toward $1,500 as today's 9 Dec US Fed rate "
-    "decision ends the quantum-scare flush off the $1,243 low. "
-    "Invalidation: any ETH/USD spot trade at or below $1,392, breaking "
-    "$1,400 support and falsifying the rebound."
+    "ETH rallies toward $1,500 on 10 Dec 2026 as today's 9 Dec US Fed rate "
+    "decision ends the quantum-scare flush from the $1,243 low. "
+    "This long call is invalidated by an ETH/USD UTC daily close below "
+    "$1,395, proving $1,400 support failed."
 )
 
 
